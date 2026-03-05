@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Timepass Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link">Movies</a>
+                    <a href="theaters.html" class="nav-link">Theaters</a>
+                    <a href="offers.html" class="nav-link">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section">
+        <div style="margin-bottom: 2rem;">
+            <a href="seat-selection.html" style="color: #9CA3AF; text-decoration: none;">← Back to Seat Selection</a>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto;">
+            <h1 class="section-title">Complete Payment</h1>
+
+            <div style="display: grid; grid-template-columns: 1fr 400px; gap: 2rem;">
+                <!-- Payment Form -->
+                <div>
+                    <div style="background-color: #1a1a1a; padding: 2rem; border-radius: 1rem; margin-bottom: 1.5rem;">
+                        <h2 class="form-label" style="font-size: 1.25rem; margin-bottom: 1rem;">Contact Information</h2>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-input" placeholder="Enter your email" value="user@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-input" placeholder="Enter your phone" value="+1 (555) 123-4567">
+                        </div>
+                    </div>
+
+                    <div style="background-color: #1a1a1a; padding: 2rem; border-radius: 1rem; margin-bottom: 1.5rem;">
+                        <h2 class="form-label" style="font-size: 1.25rem; margin-bottom: 1rem;">Apply Promo Code</h2>
+                        <div style="display: flex; gap: 1rem;">
+                            <input type="text" class="form-input" placeholder="Enter promo code" style="margin: 0;">
+                            <button class="btn-action btn-action-primary" style="white-space: nowrap;">Apply</button>
+                        </div>
+                    </div>
+
+                    <div style="background-color: #1a1a1a; padding: 2rem; border-radius: 1rem;">
+                        <h2 class="form-label" style="font-size: 1.25rem; margin-bottom: 1rem;">Payment Method</h2>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem;">
+                            <button class="filter-btn active">💳 Card</button>
+                            <button class="filter-btn">📱 UPI</button>
+                            <button class="filter-btn">🏦 Net Banking</button>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Card Number</label>
+                            <input type="text" class="form-input" placeholder="1234 5678 9012 3456" maxlength="19">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label class="form-label">Expiry Date</label>
+                                <input type="text" class="form-input" placeholder="MM/YY">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">CVV</label>
+                                <input type="text" class="form-input" placeholder="123" maxlength="3">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Cardholder Name</label>
+                            <input type="text" class="form-input" placeholder="Name on card">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Summary -->
+                <div>
+                    <div class="payment-summary">
+                        <h2 class="form-label" style="font-size: 1.25rem; margin-bottom: 1.5rem;">Booking Summary</h2>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 class="form-label">Shadow Realm</h3>
+                            <p class="footer-text" style="font-size: 0.875rem;">Action, Thriller • UA • 2h 25m</p>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid #2a2a2a;">
+                            <p class="footer-text" style="margin-bottom: 0.25rem;">Cineplex Grand</p>
+                            <p class="footer-text" style="margin-bottom: 0.25rem;">February 26, 2026 • 8:00 PM</p>
+                            <p class="footer-text">Seats: B4, B5</p>
+                        </div>
+
+                        <div class="summary-row">
+                            <span class="summary-label">Ticket Price (2x)</span>
+                            <span class="summary-value">₹500</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span class="summary-label">Convenience Fee</span>
+                            <span class="summary-value">₹50</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span class="summary-label">GST</span>
+                            <span class="summary-value">₹50</span>
+                        </div>
+
+                        <div class="summary-row" style="border: none; padding-top: 1rem;">
+                            <span class="summary-label" style="font-size: 1.125rem; font-weight: 700; color: white;">Total Amount</span>
+                            <span class="summary-total">₹600</span>
+                        </div>
+
+                        <a href="confirmation.html" class="btn-hero" style="display: block; text-align: center; width: 100%; margin-top: 1.5rem;">
+                            Pay ₹600
+                        </a>
+
+                        <p class="footer-text" style="text-align: center; margin-top: 1rem; font-size: 0.75rem;">
+                            🔒 Your payment information is secure and encrypted
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

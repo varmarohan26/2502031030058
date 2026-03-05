@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies - Timepass Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link active">Movies</a>
+                    <a href="theaters.html" class="nav-link">Theaters</a>
+                    <a href="offers.html" class="nav-link">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section">
+        <h1 class="section-title">All Movies</h1>
+        <p class="footer-text" style="margin-bottom: 2rem;">Browse all available movies</p>
+
+        <div class="search-container">
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search movies by name or genre...">
+                <div class="filter-buttons">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Now Showing</button>
+                    <button class="filter-btn">Coming Soon</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-grid">
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="https://images.unsplash.com/photo-1765510296004-614b6cc204da?w=400&h=600&fit=crop" alt="Shadow Realm">
+                    <span class="movie-rating">★ 4.5</span>
+                    <span class="status-badge status-confirmed" style="position: absolute; top: 1rem; left: 1rem;">Now Showing</span>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Shadow Realm</h3>
+                    <p class="movie-genre">Action, Thriller</p>
+                    <a href="movie-details.html" class="btn-book">Book Now</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="https://images.unsplash.com/photo-1761948245185-fc300ad20316?w=400&h=600&fit=crop" alt="Cosmic Odyssey">
+                    <span class="movie-rating">★ 4.8</span>
+                    <span class="status-badge status-confirmed" style="position: absolute; top: 1rem; left: 1rem;">Now Showing</span>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Cosmic Odyssey</h3>
+                    <p class="movie-genre">Sci-Fi, Adventure</p>
+                    <a href="movie-details.html" class="btn-book">Book Now</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="https://images.unsplash.com/photo-1620489867172-890a08b2228b?w=400&h=600&fit=crop" alt="Dark Whispers">
+                    <span class="movie-rating">★ 4.2</span>
+                    <span class="status-badge status-confirmed" style="position: absolute; top: 1rem; left: 1rem;">Now Showing</span>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Dark Whispers</h3>
+                    <p class="movie-genre">Horror, Mystery</p>
+                    <a href="movie-details.html" class="btn-book">Book Now</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="https://images.unsplash.com/photo-1758525862263-af89b090fb56?w=400&h=600&fit=crop" alt="Laugh Riot">
+                    <span class="movie-rating">★ 4.0</span>
+                    <span class="status-badge status-confirmed" style="position: absolute; top: 1rem; left: 1rem;">Now Showing</span>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Laugh Riot</h3>
+                    <p class="movie-genre">Comedy, Drama</p>
+                    <a href="movie-details.html" class="btn-book">Book Now</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="https://images.unsplash.com/photo-1762356121454-877acbd554bb?w=400&h=600&fit=crop" alt="Festival Tales">
+                    <span class="movie-rating">★ 4.6</span>
+                    <span class="status-badge status-pending" style="position: absolute; top: 1rem; left: 1rem;">Coming Soon</span>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Festival Tales</h3>
+                    <p class="movie-genre">Drama, Romance</p>
+                    <button class="btn-notify" style="width: 100%; border-radius: 9999px;">Notify Me</button>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster">
+                    <img src="https://images.unsplash.com/photo-1765510296004-614b6cc204da?w=400&h=600&fit=crop" alt="Thunder Strike">
+                    <span class="movie-rating">★ 4.3</span>
+                    <span class="status-badge status-pending" style="position: absolute; top: 1rem; left: 1rem;">Coming Soon</span>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Thunder Strike</h3>
+                    <p class="movie-genre">Action, Adventure</p>
+                    <button class="btn-notify" style="width: 100%; border-radius: 9999px;">Notify Me</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

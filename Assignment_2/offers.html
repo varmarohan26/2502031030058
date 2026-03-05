@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers - Timepass Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link">Movies</a>
+                    <a href="theaters.html" class="nav-link">Theaters</a>
+                    <a href="offers.html" class="nav-link active">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section">
+        <h1 class="section-title">Special Offers</h1>
+        <p class="footer-text" style="margin-bottom: 2rem;">Save more on your movie bookings with our exclusive offers</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 1.5rem;">
+            <div class="offer-card">
+                <div class="offer-header" style="background: linear-gradient(135deg, #E50914 0%, #c00813 100%);">
+                    <h2 class="offer-title" style="color: white; margin-bottom: 1rem;">Weekend Special</h2>
+                    <span class="offer-discount">50% OFF</span>
+                </div>
+                <div class="offer-body">
+                    <p class="offer-description">Get 50% off on all movie tickets booked on weekends</p>
+                    <div class="promo-code-box">
+                        <div>
+                            <p class="footer-text" style="font-size: 0.75rem;">Promo Code</p>
+                            <p class="promo-code">WEEKEND50</p>
+                        </div>
+                        <button class="btn-copy" onclick="copyCode('WEEKEND50', this)">Copy</button>
+                    </div>
+                    <p class="footer-text" style="font-size: 0.875rem;">📅 Valid until March 31, 2026</p>
+                    <div class="offer-terms">
+                        <p class="form-label">Terms & Conditions:</p>
+                        <ul>
+                            <li>Valid only on Saturday and Sunday</li>
+                            <li>Maximum discount up to ₹200</li>
+                            <li>Not applicable on blockbuster movies</li>
+                        </ul>
+                    </div>
+                    <a href="movies.html" class="btn-book" style="margin-top: 1rem;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-header" style="background: linear-gradient(135deg, #FDB913 0%, #e5a30f 100%);">
+                    <h2 class="offer-title" style="color: white; margin-bottom: 1rem;">First Booking Offer</h2>
+                    <span class="offer-discount">₹150 OFF</span>
+                </div>
+                <div class="offer-body">
+                    <p class="offer-description">Flat ₹150 off on your first movie ticket booking</p>
+                    <div class="promo-code-box">
+                        <div>
+                            <p class="footer-text" style="font-size: 0.75rem;">Promo Code</p>
+                            <p class="promo-code">FIRST150</p>
+                        </div>
+                        <button class="btn-copy" onclick="copyCode('FIRST150', this)">Copy</button>
+                    </div>
+                    <p class="footer-text" style="font-size: 0.875rem;">📅 Valid until December 31, 2026</p>
+                    <div class="offer-terms">
+                        <p class="form-label">Terms & Conditions:</p>
+                        <ul>
+                            <li>Valid only for new users</li>
+                            <li>Minimum booking amount ₹300</li>
+                            <li>One time use per user</li>
+                        </ul>
+                    </div>
+                    <a href="movies.html" class="btn-book" style="margin-top: 1rem;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-header" style="background: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%);">
+                    <h2 class="offer-title" style="color: white; margin-bottom: 1rem;">Bank Card Discount</h2>
+                    <span class="offer-discount">25% OFF</span>
+                </div>
+                <div class="offer-body">
+                    <p class="offer-description">Get 25% off when you pay with HDFC/ICICI credit cards</p>
+                    <div class="promo-code-box">
+                        <div>
+                            <p class="footer-text" style="font-size: 0.75rem;">Promo Code</p>
+                            <p class="promo-code">BANKCARD25</p>
+                        </div>
+                        <button class="btn-copy" onclick="copyCode('BANKCARD25', this)">Copy</button>
+                    </div>
+                    <p class="footer-text" style="font-size: 0.875rem;">📅 Valid until April 30, 2026</p>
+                    <div class="offer-terms">
+                        <p class="form-label">Terms & Conditions:</p>
+                        <ul>
+                            <li>Valid on select credit cards only</li>
+                            <li>Maximum discount up to ₹150</li>
+                            <li>Applicable on all days</li>
+                        </ul>
+                    </div>
+                    <a href="movies.html" class="btn-book" style="margin-top: 1rem;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-header" style="background: linear-gradient(135deg, #10B981 0%, #059669 100%);">
+                    <h2 class="offer-title" style="color: white; margin-bottom: 1rem;">Tuesday Treat</h2>
+                    <span class="offer-discount">₹99 ONLY</span>
+                </div>
+                <div class="offer-body">
+                    <p class="offer-description">Book any movie ticket at just ₹99 every Tuesday</p>
+                    <div class="promo-code-box">
+                        <div>
+                            <p class="footer-text" style="font-size: 0.75rem;">Promo Code</p>
+                            <p class="promo-code">TUESDAY99</p>
+                        </div>
+                        <button class="btn-copy" onclick="copyCode('TUESDAY99', this)">Copy</button>
+                    </div>
+                    <p class="footer-text" style="font-size: 0.875rem;">📅 Valid until December 31, 2026</p>
+                    <div class="offer-terms">
+                        <p class="form-label">Terms & Conditions:</p>
+                        <ul>
+                            <li>Valid only on Tuesdays</li>
+                            <li>Limited to 2 tickets per booking</li>
+                            <li>Select theaters only</li>
+                        </ul>
+                    </div>
+                    <a href="movies.html" class="btn-book" style="margin-top: 1rem;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-header" style="background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);">
+                    <h2 class="offer-title" style="color: white; margin-bottom: 1rem;">Group Booking</h2>
+                    <span class="offer-discount">30% OFF</span>
+                </div>
+                <div class="offer-body">
+                    <p class="offer-description">Book 4 or more tickets and get 30% off on total amount</p>
+                    <div class="promo-code-box">
+                        <div>
+                            <p class="footer-text" style="font-size: 0.75rem;">Promo Code</p>
+                            <p class="promo-code">GROUP30</p>
+                        </div>
+                        <button class="btn-copy" onclick="copyCode('GROUP30', this)">Copy</button>
+                    </div>
+                    <p class="footer-text" style="font-size: 0.875rem;">📅 Valid until March 31, 2026</p>
+                    <div class="offer-terms">
+                        <p class="form-label">Terms & Conditions:</p>
+                        <ul>
+                            <li>Minimum 4 tickets required</li>
+                            <li>Maximum discount up to ₹400</li>
+                            <li>Valid on all movies</li>
+                        </ul>
+                    </div>
+                    <a href="movies.html" class="btn-book" style="margin-top: 1rem;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-header" style="background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);">
+                    <h2 class="offer-title" style="color: white; margin-bottom: 1rem;">Student Discount</h2>
+                    <span class="offer-discount">40% OFF</span>
+                </div>
+                <div class="offer-body">
+                    <p class="offer-description">Students get flat 40% off with valid student ID</p>
+                    <div class="promo-code-box">
+                        <div>
+                            <p class="footer-text" style="font-size: 0.75rem;">Promo Code</p>
+                            <p class="promo-code">STUDENT40</p>
+                        </div>
+                        <button class="btn-copy" onclick="copyCode('STUDENT40', this)">Copy</button>
+                    </div>
+                    <p class="footer-text" style="font-size: 0.875rem;">📅 Valid until December 31, 2026</p>
+                    <div class="offer-terms">
+                        <p class="form-label">Terms & Conditions:</p>
+                        <ul>
+                            <li>Valid student ID required</li>
+                            <li>Maximum discount up to ₹180</li>
+                            <li>Valid on weekdays only</li>
+                        </ul>
+                    </div>
+                    <a href="movies.html" class="btn-book" style="margin-top: 1rem;">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- How to Use Section -->
+        <div style="background-color: #1a1a1a; border-radius: 1rem; padding: 3rem; margin-top: 4rem;">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 3rem;">How to Use Promo Codes</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: center;">
+                <div>
+                    <div style="width: 4rem; height: 4rem; background-color: #E50914; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.5rem; font-weight: 700;">1</div>
+                    <h3 class="form-label">Select Your Movie</h3>
+                    <p class="footer-text">Browse and choose your favorite movie and showtime</p>
+                </div>
+                <div>
+                    <div style="width: 4rem; height: 4rem; background-color: #E50914; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.5rem; font-weight: 700;">2</div>
+                    <h3 class="form-label">Enter Promo Code</h3>
+                    <p class="footer-text">Apply the promo code at checkout page</p>
+                </div>
+                <div>
+                    <div style="width: 4rem; height: 4rem; background-color: #E50914; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.5rem; font-weight: 700;">3</div>
+                    <h3 class="form-label">Enjoy Savings</h3>
+                    <p class="footer-text">Complete payment and enjoy your movie with amazing discounts</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function copyCode(code, button) {
+            navigator.clipboard.writeText(code).then(function() {
+                button.textContent = '✓';
+                setTimeout(function() {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

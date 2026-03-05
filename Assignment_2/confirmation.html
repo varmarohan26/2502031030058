@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed - Timepass Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link">Movies</a>
+                    <a href="theaters.html" class="nav-link">Theaters</a>
+                    <a href="offers.html" class="nav-link">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="confirmation-container">
+        <div class="success-icon">✓</div>
+        <h1 class="confirmation-title">Booking Confirmed!</h1>
+        <p style="color: #9CA3AF; margin-bottom: 2rem;">Your tickets have been booked successfully</p>
+
+        <div class="booking-id">
+            <p class="footer-text" style="font-size: 0.75rem; margin-bottom: 0.5rem;">Booking ID</p>
+            <div style="font-size: 1.5rem; font-weight: 700;">TKT2026FEB26001</div>
+        </div>
+
+        <div style="background-color: #2a2a2a; padding: 2rem; border-radius: 0.75rem; margin: 2rem 0; text-align: left;">
+            <h2 class="form-label" style="font-size: 1.25rem; margin-bottom: 1.5rem; text-align: center;">Booking Details</h2>
+            
+            <div style="display: grid; gap: 1rem;">
+                <div style="display: flex; justify-content: space-between;">
+                    <span class="footer-text">Movie</span>
+                    <span class="form-label">Shadow Realm</span>
+                </div>
+                <div style="display: flex; justify-content: space-between;">
+                    <span class="footer-text">Theater</span>
+                    <span class="form-label">Cineplex Grand</span>
+                </div>
+                <div style="display: flex; justify-content: space-between;">
+                    <span class="footer-text">Date & Time</span>
+                    <span class="form-label">Feb 26, 2026 • 8:00 PM</span>
+                </div>
+                <div style="display: flex; justify-content: space-between;">
+                    <span class="footer-text">Seats</span>
+                    <span class="form-label">B4, B5</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding-top: 1rem; border-top: 1px solid #3a3a3a;">
+                    <span class="footer-text">Total Paid</span>
+                    <span class="form-label" style="color: #E50914; font-size: 1.25rem;">₹600</span>
+                </div>
+            </div>
+        </div>
+
+        <p style="color: #9CA3AF; font-size: 0.875rem; margin-bottom: 1.5rem;">
+            📧 A confirmation email has been sent to <strong>user@example.com</strong><br>
+            📱 Show this booking ID at the theater counter
+        </p>
+
+        <div style="display: flex; gap: 1rem; justify-content: center;">
+            <button class="btn-action btn-action-primary" onclick="window.print()">📄 Download Ticket</button>
+            <a href="home.html" class="btn-action btn-action-secondary">🏠 Back to Home</a>
+        </div>
+
+        <div style="margin-top: 2rem; padding: 1.5rem; background-color: #1a1a1a; border-radius: 0.75rem; border: 2px dashed #FDB913;">
+            <p style="color: #FDB913; font-weight: 600; margin-bottom: 0.5rem;">🎉 Thank you for booking with us!</p>
+            <p class="footer-text" style="font-size: 0.875rem;">Enjoy your movie experience. Don't forget to arrive 15 minutes early!</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

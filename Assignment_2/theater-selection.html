@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Theater - Timepass Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link">Movies</a>
+                    <a href="theaters.html" class="nav-link">Theaters</a>
+                    <a href="offers.html" class="nav-link">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section">
+        <div style="margin-bottom: 2rem;">
+            <a href="movie-details.html" style="color: #9CA3AF; text-decoration: none;">← Back to Movie</a>
+        </div>
+
+        <h1 class="section-title">Shadow Realm</h1>
+        <p class="footer-text" style="margin-bottom: 2rem;">Select a theater and showtime</p>
+
+        <!-- Date Selector -->
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem; overflow-x: auto; padding-bottom: 1rem;">
+            <button class="filter-btn active">Today<br><span style="font-size: 0.75rem;">FEB 26</span></button>
+            <button class="filter-btn">Tomorrow<br><span style="font-size: 0.75rem;">FEB 27</span></button>
+            <button class="filter-btn">Friday<br><span style="font-size: 0.75rem;">FEB 28</span></button>
+            <button class="filter-btn">Saturday<br><span style="font-size: 0.75rem;">MAR 01</span></button>
+            <button class="filter-btn">Sunday<br><span style="font-size: 0.75rem;">MAR 02</span></button>
+        </div>
+
+        <!-- Theater List with Showtimes -->
+        <div class="theater-card">
+            <div class="theater-header">
+                <h2 class="theater-name">Cineplex Grand</h2>
+                <p class="theater-location">📍 Downtown, 123 Main Street</p>
+                <div class="facilities">
+                    <span class="facility-tag">IMAX</span>
+                    <span class="facility-tag">3D</span>
+                    <span class="facility-tag">Dolby Atmos</span>
+                </div>
+            </div>
+            <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                <p class="form-label" style="margin-bottom: 1rem;">Select Showtime</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.75rem;">
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">10:00 AM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">1:30 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">4:45 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">8:00 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">10:30 PM</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="theater-card">
+            <div class="theater-header">
+                <h2 class="theater-name">Royal Cinema</h2>
+                <p class="theater-location">📍 City Center, 789 Park Road</p>
+                <div class="facilities">
+                    <span class="facility-tag">IMAX</span>
+                    <span class="facility-tag">4DX</span>
+                    <span class="facility-tag">3D</span>
+                </div>
+            </div>
+            <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                <p class="form-label" style="margin-bottom: 1rem;">Select Showtime</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.75rem;">
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">11:00 AM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">2:30 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">6:00 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">9:30 PM</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="theater-card">
+            <div class="theater-header">
+                <h2 class="theater-name">Metro Cinemas</h2>
+                <p class="theater-location">📍 Westside, 654 Hill Street</p>
+                <div class="facilities">
+                    <span class="facility-tag">IMAX</span>
+                    <span class="facility-tag">3D</span>
+                    <span class="facility-tag">Dolby Atmos</span>
+                </div>
+            </div>
+            <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                <p class="form-label" style="margin-bottom: 1rem;">Select Showtime</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.75rem;">
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">9:30 AM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">12:45 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">4:00 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">7:15 PM</a>
+                    <a href="seat-selection.html" class="btn-action btn-action-secondary">10:45 PM</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

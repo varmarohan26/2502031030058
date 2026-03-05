@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theaters - Timepass Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link">Movies</a>
+                    <a href="theaters.html" class="nav-link active">Theaters</a>
+                    <a href="offers.html" class="nav-link">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section">
+        <h1 class="section-title">All Theaters</h1>
+        <p class="footer-text" style="margin-bottom: 2rem;">Find theaters near you</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); gap: 1.5rem;">
+            <div class="theater-card">
+                <div class="theater-header">
+                    <h2 class="theater-name">Cineplex Grand</h2>
+                    <p class="theater-location">📍 Downtown, 123 Main Street</p>
+                    <div class="theater-meta">
+                        <span class="theater-rating">★ 4.5</span>
+                        <span class="footer-text">8 Screens</span>
+                        <span class="footer-text">📍 2.5 km</span>
+                    </div>
+                </div>
+                <div>
+                    <p class="form-label" style="margin-bottom: 0.5rem;">Facilities</p>
+                    <div class="facilities">
+                        <span class="facility-tag">IMAX</span>
+                        <span class="facility-tag">3D</span>
+                        <span class="facility-tag">Dolby Atmos</span>
+                        <span class="facility-tag">Parking</span>
+                    </div>
+                </div>
+                <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                    <p class="footer-text">📞 +1 (555) 123-4567</p>
+                </div>
+                <div class="theater-actions">
+                    <a href="movies.html" class="btn-action btn-action-primary">View Movies</a>
+                    <button class="btn-action btn-action-secondary">Directions</button>
+                </div>
+            </div>
+
+            <div class="theater-card">
+                <div class="theater-header">
+                    <h2 class="theater-name">MovieMax Theater</h2>
+                    <p class="theater-location">📍 Uptown, 456 Oak Avenue</p>
+                    <div class="theater-meta">
+                        <span class="theater-rating">★ 4.3</span>
+                        <span class="footer-text">6 Screens</span>
+                        <span class="footer-text">📍 5.2 km</span>
+                    </div>
+                </div>
+                <div>
+                    <p class="form-label" style="margin-bottom: 0.5rem;">Facilities</p>
+                    <div class="facilities">
+                        <span class="facility-tag">3D</span>
+                        <span class="facility-tag">Dolby Atmos</span>
+                        <span class="facility-tag">Cafe</span>
+                        <span class="facility-tag">Parking</span>
+                    </div>
+                </div>
+                <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                    <p class="footer-text">📞 +1 (555) 234-5678</p>
+                </div>
+                <div class="theater-actions">
+                    <a href="movies.html" class="btn-action btn-action-primary">View Movies</a>
+                    <button class="btn-action btn-action-secondary">Directions</button>
+                </div>
+            </div>
+
+            <div class="theater-card">
+                <div class="theater-header">
+                    <h2 class="theater-name">Royal Cinema</h2>
+                    <p class="theater-location">📍 City Center, 789 Park Road</p>
+                    <div class="theater-meta">
+                        <span class="theater-rating">★ 4.7</span>
+                        <span class="footer-text">10 Screens</span>
+                        <span class="footer-text">📍 3.8 km</span>
+                    </div>
+                </div>
+                <div>
+                    <p class="form-label" style="margin-bottom: 0.5rem;">Facilities</p>
+                    <div class="facilities">
+                        <span class="facility-tag">IMAX</span>
+                        <span class="facility-tag">4DX</span>
+                        <span class="facility-tag">3D</span>
+                        <span class="facility-tag">Dolby Atmos</span>
+                        <span class="facility-tag">Food Court</span>
+                        <span class="facility-tag">Parking</span>
+                    </div>
+                </div>
+                <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                    <p class="footer-text">📞 +1 (555) 345-6789</p>
+                </div>
+                <div class="theater-actions">
+                    <a href="movies.html" class="btn-action btn-action-primary">View Movies</a>
+                    <button class="btn-action btn-action-secondary">Directions</button>
+                </div>
+            </div>
+
+            <div class="theater-card">
+                <div class="theater-header">
+                    <h2 class="theater-name">Star Multiplex</h2>
+                    <p class="theater-location">📍 Eastside, 321 River Drive</p>
+                    <div class="theater-meta">
+                        <span class="theater-rating">★ 4.2</span>
+                        <span class="footer-text">5 Screens</span>
+                        <span class="footer-text">📍 6.1 km</span>
+                    </div>
+                </div>
+                <div>
+                    <p class="form-label" style="margin-bottom: 0.5rem;">Facilities</p>
+                    <div class="facilities">
+                        <span class="facility-tag">3D</span>
+                        <span class="facility-tag">Cafe</span>
+                        <span class="facility-tag">Parking</span>
+                    </div>
+                </div>
+                <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                    <p class="footer-text">📞 +1 (555) 456-7890</p>
+                </div>
+                <div class="theater-actions">
+                    <a href="movies.html" class="btn-action btn-action-primary">View Movies</a>
+                    <button class="btn-action btn-action-secondary">Directions</button>
+                </div>
+            </div>
+
+            <div class="theater-card">
+                <div class="theater-header">
+                    <h2 class="theater-name">Metro Cinemas</h2>
+                    <p class="theater-location">📍 Westside, 654 Hill Street</p>
+                    <div class="theater-meta">
+                        <span class="theater-rating">★ 4.4</span>
+                        <span class="footer-text">7 Screens</span>
+                        <span class="footer-text">📍 4.3 km</span>
+                    </div>
+                </div>
+                <div>
+                    <p class="form-label" style="margin-bottom: 0.5rem;">Facilities</p>
+                    <div class="facilities">
+                        <span class="facility-tag">IMAX</span>
+                        <span class="facility-tag">3D</span>
+                        <span class="facility-tag">Dolby Atmos</span>
+                        <span class="facility-tag">Food Court</span>
+                        <span class="facility-tag">Parking</span>
+                    </div>
+                </div>
+                <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                    <p class="footer-text">📞 +1 (555) 567-8901</p>
+                </div>
+                <div class="theater-actions">
+                    <a href="movies.html" class="btn-action btn-action-primary">View Movies</a>
+                    <button class="btn-action btn-action-secondary">Directions</button>
+                </div>
+            </div>
+
+            <div class="theater-card">
+                <div class="theater-header">
+                    <h2 class="theater-name">Premium Palace</h2>
+                    <p class="theater-location">📍 North Plaza, 987 Crown Boulevard</p>
+                    <div class="theater-meta">
+                        <span class="theater-rating">★ 4.8</span>
+                        <span class="footer-text">12 Screens</span>
+                        <span class="footer-text">📍 7.5 km</span>
+                    </div>
+                </div>
+                <div>
+                    <p class="form-label" style="margin-bottom: 0.5rem;">Facilities</p>
+                    <div class="facilities">
+                        <span class="facility-tag">IMAX</span>
+                        <span class="facility-tag">4DX</span>
+                        <span class="facility-tag">3D</span>
+                        <span class="facility-tag">Dolby Atmos</span>
+                        <span class="facility-tag">Recliner Seats</span>
+                        <span class="facility-tag">Food Court</span>
+                        <span class="facility-tag">Valet Parking</span>
+                    </div>
+                </div>
+                <div style="padding-top: 1rem; border-top: 1px solid #2a2a2a;">
+                    <p class="footer-text">📞 +1 (555) 678-9012</p>
+                </div>
+                <div class="theater-actions">
+                    <a href="movies.html" class="btn-action btn-action-primary">View Movies</a>
+                    <button class="btn-action btn-action-secondary">Directions</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

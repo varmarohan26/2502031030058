@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow Realm - Movie Details</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link">Movies</a>
+                    <a href="theaters.html" class="nav-link">Theaters</a>
+                    <a href="offers.html" class="nav-link">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Movie Hero -->
+    <div style="position: relative; height: 500px;">
+        <img src="https://images.unsplash.com/photo-1765510296004-614b6cc204da?w=1920&h=500&fit=crop" alt="Shadow Realm" style="width: 100%; height: 100%; object-fit: cover;">
+        <div style="position: absolute; inset: 0; background: linear-gradient(to top, #121212 0%, rgba(18, 18, 18, 0.7) 50%, transparent 100%);"></div>
+    </div>
+
+    <div class="container" style="margin-top: -150px; position: relative; z-index: 10;">
+        <div style="display: grid; grid-template-columns: 300px 1fr; gap: 2rem;">
+            <!-- Poster -->
+            <div>
+                <img src="https://images.unsplash.com/photo-1765510296004-614b6cc204da?w=300&h=450&fit=crop" alt="Shadow Realm" style="width: 100%; border-radius: 1rem; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);">
+            </div>
+
+            <!-- Movie Info -->
+            <div>
+                <h1 style="font-size: 3rem; font-weight: 700; margin-bottom: 1rem;">Shadow Realm</h1>
+                
+                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                    <span class="rating-badge">★ 4.5</span>
+                    <span style="color: #9CA3AF;">Action, Thriller</span>
+                    <span style="color: #9CA3AF;">• 2h 25m</span>
+                    <span style="color: #9CA3AF;">• UA</span>
+                </div>
+
+                <p style="color: #D1D5DB; font-size: 1.125rem; line-height: 1.8; margin-bottom: 2rem;">
+                    In a world where shadows come alive, a lone warrior must navigate through the dark realm to save humanity. 
+                    Packed with intense action sequences and mind-bending plot twists, Shadow Realm takes you on an unforgettable journey 
+                    through darkness and light.
+                </p>
+
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 2rem;">
+                    <div>
+                        <p class="footer-text">Director</p>
+                        <p class="form-label">James Cameron</p>
+                    </div>
+                    <div>
+                        <p class="footer-text">Release Date</p>
+                        <p class="form-label">February 15, 2026</p>
+                    </div>
+                    <div>
+                        <p class="footer-text">Language</p>
+                        <p class="form-label">English, Hindi</p>
+                    </div>
+                    <div>
+                        <p class="footer-text">Format</p>
+                        <p class="form-label">2D, 3D, IMAX</p>
+                    </div>
+                </div>
+
+                <a href="theater-selection.html" class="btn-hero" style="display: inline-block;">Book Tickets</a>
+            </div>
+        </div>
+
+        <!-- Cast Section -->
+        <div style="margin-top: 4rem;">
+            <h2 class="section-title">Cast & Crew</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1.5rem;">
+                <div style="text-align: center;">
+                    <div style="width: 150px; height: 150px; border-radius: 50%; background-color: #2a2a2a; margin: 0 auto 1rem;"></div>
+                    <p class="form-label">Tom Holland</p>
+                    <p class="footer-text" style="font-size: 0.875rem;">Lead Actor</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="width: 150px; height: 150px; border-radius: 50%; background-color: #2a2a2a; margin: 0 auto 1rem;"></div>
+                    <p class="form-label">Emma Stone</p>
+                    <p class="footer-text" style="font-size: 0.875rem;">Lead Actress</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="width: 150px; height: 150px; border-radius: 50%; background-color: #2a2a2a; margin: 0 auto 1rem;"></div>
+                    <p class="form-label">Idris Elba</p>
+                    <p class="footer-text" style="font-size: 0.875rem;">Supporting</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="width: 150px; height: 150px; border-radius: 50%; background-color: #2a2a2a; margin: 0 auto 1rem;"></div>
+                    <p class="form-label">Scarlett Johansson</p>
+                    <p class="footer-text" style="font-size: 0.875rem;">Supporting</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

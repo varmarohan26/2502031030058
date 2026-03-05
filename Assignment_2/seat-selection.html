@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Seats - Timepass Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="home.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                    </svg>
+                    <span>Timepass Tickets</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="movies.html" class="nav-link">Movies</a>
+                    <a href="theaters.html" class="nav-link">Theaters</a>
+                    <a href="offers.html" class="nav-link">Offers</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="login.html" class="btn-secondary">Login</a>
+                    <a href="register.html" class="btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container section">
+        <div style="margin-bottom: 2rem;">
+            <a href="theater-selection.html" style="color: #9CA3AF; text-decoration: none;">← Back to Theaters</a>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h1 class="section-title" style="text-align: center;">Select Your Seats</h1>
+            <p class="footer-text" style="text-align: center; margin-bottom: 1rem;">Cineplex Grand • 8:00 PM • February 26, 2026</p>
+
+            <!-- Screen -->
+            <div class="screen-container">
+                <div class="screen"></div>
+                <p class="screen-label">SCREEN THIS WAY</p>
+            </div>
+
+            <!-- Seat Legend -->
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <div class="legend-box" style="background-color: #2a2a2a; border: 2px solid #3a3a3a;"></div>
+                    <span>Available</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-box" style="background-color: #E50914; border: 2px solid #E50914;"></div>
+                    <span>Selected</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-box" style="background-color: #4B5563; border: 2px solid #4B5563;"></div>
+                    <span>Occupied</span>
+                </div>
+            </div>
+
+            <!-- Seat Grid -->
+            <div class="seat-grid">
+                <!-- Row A -->
+                <div class="seat occupied"></div>
+                <div class="seat occupied"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat occupied"></div>
+                <div class="seat occupied"></div>
+
+                <!-- Row B -->
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat selected"></div>
+                <div class="seat selected"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+
+                <!-- Row C -->
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat occupied"></div>
+                <div class="seat occupied"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+
+                <!-- Row D -->
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat occupied"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+
+                <!-- Row E -->
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+
+                <!-- Row F -->
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat occupied"></div>
+                <div class="seat occupied"></div>
+                <div class="seat occupied"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+            </div>
+
+            <!-- Booking Summary -->
+            <div style="background-color: #1a1a1a; padding: 2rem; border-radius: 1rem; margin-top: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <div>
+                        <p class="footer-text">Selected Seats</p>
+                        <p class="form-label" style="font-size: 1.25rem;">B4, B5</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p class="footer-text">Total Amount</p>
+                        <p class="form-label" style="font-size: 1.5rem; color: #E50914;">₹600</p>
+                    </div>
+                </div>
+                <a href="payment.html" class="btn-hero" style="display: block; text-align: center; width: 100%;">Proceed to Payment</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Timepass Tickets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple seat selection interaction
+        document.querySelectorAll('.seat').forEach(seat => {
+            if (!seat.classList.contains('occupied')) {
+                seat.addEventListener('click', function() {
+                    this.classList.toggle('selected');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
